@@ -1,5 +1,4 @@
-import { allCountries } from "./utils.js";
-import { displayCountries } from "./script.js";
+import { allCountries, apiError } from "./utils.js";
+import { init } from "./script.js";
 
-displayCountries(allCountries);
-console.log(allCountries);
+init(allCountries, apiError);
